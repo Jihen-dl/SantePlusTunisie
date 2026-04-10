@@ -1,0 +1,27 @@
+.logout_div
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url();
+    width: 200px;
+    height: 150px;
+    background-color: rgba(117, 129, 255, 0.511);
+    border-radius: 10%;
+    margin-top:8%;
+
+}
+.logout_div  .logout
+{
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    font-family: "Inter",sans-serif;
+    letter-spacing: 0.01rem;
+    border: none;
+    outline: none;
+    background-color: rgb(0, 87, 226);
+    width: 150px;
+    height: 45px;
+    box-shadow: 5px 5px 5px rgba(7, 87, 216, 0.796);
+}

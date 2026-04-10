@@ -1,0 +1,157 @@
+/* sidebar.css */
+
+/* Sidebar container */
+.sidebar-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #042764;
+  height: 100vh;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  z-index: 200;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+/* Profile section */
+.profile-section {
+  padding: 25px 15px;
+  border-bottom: 1px solid #4a5568;
+  text-align: center;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 2px solid #718096;
+}
+
+.profile-info h3 {
+  color: #fff;
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.profile-info p {
+  color: #cbd5e0;
+  margin: 5px 0 0;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* Navigation menu */
+.nav-menu,
+#nav-content {
+  margin: -50px 0;
+  padding: 50px 0;
+  position: fixed;
+  flex: 1;
+  width: var(--navbar-width);
+  background: var(--navbar-dark-primary);
+  box-shadow: 0 0 0 16px var(--navbar-dark-primary);
+  direction: rtl;
+  overflow-x: hidden;
+  transition: width 0.2s;
+  margin-left: 0;
+  left: 50%;
+}
+
+#nav-content::-webkit-scrollbar {
+  width: 8px;
+    height: 16px;
+}
+
+#nav-content::-webkit-scrollbar-thumb {
+  border-radius: 99px;
+  background-color: #D62929;
+}
+
+#nav-content::-webkit-scrollbar-button {
+  height: 16px;
+}
+
+/* Highlight selection */
+#nav-content-highlight {
+  position: absolute;
+  left: 16px;
+  top: -70px;
+  width: calc(100% - 16px);
+  height: 100px;
+  background: var(--bg);
+  background-attachment: fixed;
+  border-radius: 16px 0 0 16px;
+  transition: top 0.2s;
+}
+
+#nav-content-highlight:before,
+#nav-content-highlight:after {
+  content: "";
+    position: absolute;
+    right: 0;
+    bottom: 100%;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    box-shadow: 16px 16px var(--bg);
+}
+
+#nav-content-highlight:after {
+  top: 100%;
+  box-shadow: 16px -16px var(--bg);
+}
+
+
+/* Navigation item */
+.nav-item {
+  color: #cbd5e0;
+  text-decoration: none;
+  padding: 12px 15px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: #4a5568;
+}
+
+.nav-item.active {
+  background-color: #4299e1;
+  color: white;
+}
+
+/* Icon */
+.nav-icon {
+  width: 26px;
+  height: 26px;
+  filter: brightness(1.2);
+}
+
+/* Logout button */
+.logout-button {
+  margin: 35px;
+  padding: 15px;
+  background-color: #072ac5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.logout-button:hover {
+  background-color: #2f15be;
+}
+
